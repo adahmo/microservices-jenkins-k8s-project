@@ -7,7 +7,7 @@ terraform {
   }
 
   backend "s3" {
-    bucket = "adamumj-ecr-tfstate-2021
+    bucket = "adamumj-ecr-tfstate-2021"
     key    = "ecr/terraform.tfstate"
     region = "us-east-1"
   }
