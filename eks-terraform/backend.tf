@@ -7,8 +7,8 @@ terraform {
   }
 
   backend "s3" {
-    bucket = "aluruarumullaa2"
-    key    = "k8/terraform.tfstate"
+    bucket = "adamumj-ecr-tfstate-2020"
+    key    = "ecr/terraform.tfstate"
     region = "us-east-1"
   }
 
